@@ -1,13 +1,3 @@
-# Introduction to Bookworm
-
-![bookworm screenshot](https://github.com/YaleDHLab/lab-workshops/blob/master/bookworm/images/federalist.png)
-
-Bookworm is an open-source data visualization package that helps reveal trends in plaintext documents over time. The following guide will walk users through the steps required to create a Bookworm instance from source code on a Linux server. At the end of the guide, you should have an interactive web page that looks like the image above.
-
-# Getting Started with Amazon Web Services
-
-To get started, we will need access to a Linux server. To do so, we'll [register for an account with Amazon Web Services](aws.amazon.com/free) (AWS), which gives students one year of free services. After registering, you'll be able to create Linux servers with just a few mouse clicks. For the purposes of this guide, you'll want to proceed as follows:
-
 ## Creating an EC2 Instance
 
 **To create an EC2 Instance, you'll first need to sign into your AWS account.**
