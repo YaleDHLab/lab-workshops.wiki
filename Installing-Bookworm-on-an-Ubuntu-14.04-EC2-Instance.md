@@ -1,6 +1,6 @@
 This guide assume you have a .pem file that corresponds to an Ubuntu 14.04 m4.large instance. 
 
-If you don't have one of those, please follow [this guide](https://github.com/YaleDHLab/lab-workshops/tree/master/bookworm) to create the required pem file, then continue below.
+If you don't have one of those, please follow [this guide](https://github.com/YaleDHLab/lab-workshops/wiki/Creating-an-EC2-Instance-on-AWS) to create the required pem file, then continue below.
 
 ## Installing Bookworm
 
