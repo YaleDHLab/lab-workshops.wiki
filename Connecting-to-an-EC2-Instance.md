@@ -20,4 +20,4 @@ chmod bookworm.pem 600
 ssh -i bookworm.pem ubuntu@{{your public ip}}
 ```
 
-You should now see a greeting message. If you do, feel free to advance to the next stage to install Bookworm on your server.
+You should now see a greeting message. If you do, feel free to advance to the [next stage](https://github.com/YaleDHLab/lab-workshops/wiki/Installing-Bookworm-on-an-Ubuntu-14.04-EC2-Instance) to install Bookworm on your server.
