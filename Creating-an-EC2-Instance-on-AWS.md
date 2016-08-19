@@ -1,5 +1,3 @@
-## Creating an EC2 Instance
-
 **To create an EC2 Instance, you'll first need to sign into your AWS account.**
 
 ![account signin](https://github.com/YaleDHLab/lab-workshops/blob/master/bookworm/images/sign_in.png)
