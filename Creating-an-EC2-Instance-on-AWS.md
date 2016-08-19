@@ -40,4 +40,4 @@
 
 Make sure to save the downloaded .pem file in a location you can remember--you'll need it for the next steps.
 
-That's it! You're now ready to connect to your Linux server! To do so, you can follow the guide for Windows here, or the guide for Mac users here.
+That's it! You're now ready to connect to your Linux server! To do so, you can follow the guide [here](https://github.com/YaleDHLab/lab-workshops/wiki/Connecting-to-an-EC2-Instance).
