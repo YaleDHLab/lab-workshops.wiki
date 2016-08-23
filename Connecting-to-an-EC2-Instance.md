@@ -16,7 +16,7 @@ Once you have identified the public IP of your instance, move your .pem file to 
 
 ```
 cd Desktop
-chmod bookworm.pem 600
+chmod 600 bookworm.pem
 ssh -i bookworm.pem ubuntu@{{your public ip}}
 ```
 
