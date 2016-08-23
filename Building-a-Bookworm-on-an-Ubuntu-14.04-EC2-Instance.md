@@ -41,12 +41,9 @@ cd ~
 git clone https://github.com/bmschmidt/federalist-bookworm.git
 mv federalist-bookworm federalist
 make -C federalist
-What is the name of the bookworm -> {{ accept the default }}
-What is the *client* password for MySQL -> {{ accept the default }}
-What is the *client* username for MySQL -> {{ accept the default }}
 
 # relocate the cgi-bin script
-sudo cp ~/BookwormDB/bookwormDB/bin/dbbindings.py /usr/lib/cgi-bin
+sudo cp ~/BookwormDB/bookwormDB/bin/dbbindings.py /usr/lib/cgi-bin/
 
 # build the gui
 cd federalist
