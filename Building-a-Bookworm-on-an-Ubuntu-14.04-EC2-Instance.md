@@ -81,7 +81,7 @@ begin with dbbindings.py?query=...
 
 If you click on those requests and get a json file that indicates there was a database error,
 then the user requesting the data for the client does not have permission to query the database.
-you will need to figure out which user is making those requests and then add them to the db.
+You may want to figure out which user is making those requests and then add them to the db.
 
 To figure out the user that's making database requests, take a look at the logs (`sudo vim /var/log/apache2/error.log`) Then, to grant that user read permissions to the database, you
 can do:
