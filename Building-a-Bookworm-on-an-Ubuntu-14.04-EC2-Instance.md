@@ -101,7 +101,7 @@ screen
 tar -zxf custom_bookworm.tar.gz
 ```
 
-#### 1) Loading your data into a Bookworm
+#### 2) Loading your data into a Bookworm
 
 At this point, you should have a terminal in the root directory of your AWS instance. To verify that you have the right files in the right places, you can run the following commands:
 
