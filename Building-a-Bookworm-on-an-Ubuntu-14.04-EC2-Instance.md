@@ -2,7 +2,7 @@ This guide assume you have a .pem file that corresponds to an Ubuntu 14.04 m4.la
 
 If you don't have one of those, please follow [this guide](https://github.com/YaleDHLab/lab-workshops/wiki/Creating-an-EC2-Instance-on-AWS) to create the required pem file, then continue below.
 
-## Installing Bookworm
+# Installing Bookworm
 
 ```
 # access the instance
@@ -72,7 +72,7 @@ select date_day from the Time dropdown, increase the smoothing if desired, and q
 for 'federal'. You may need to query twice to get the visualization to load the
 first time.
 
-## Building a Bookworm with custom data
+# Building a Bookworm with custom data
 
 The steps above guide one through the process of creating a Bookworm using the Federalist data, but if you have a different data set for which you'd like to build a Bookworm, you can proceed as follows. First, issue the terminal commands above, which will provision your instance with the requisite materials for a custom Bookworm. 
 
@@ -169,7 +169,7 @@ wget http://ipinfo.io/ip -qO -
 # e.g. http://52.43.181.52/federalist/
 ```
 
-## Troubleshooting
+# Troubleshooting
 
 #### Visualization doesn't load
 
