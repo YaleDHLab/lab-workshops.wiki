@@ -126,10 +126,11 @@ The output of the second command should look like the following:
 │   ├── setup.cfg
 │   ├── setup.py
 │   └── tests
-├── custom_data
+├── custom_bookworm
 │   ├── field_descriptions.json
 │   ├── input.txt
 │   └── jsoncatalog.txt
+├── custom_bookworm.tar.gz
 ├── federalist
 │   ├── bookworm.cnf
 │   ├── federalist.papers.xml
