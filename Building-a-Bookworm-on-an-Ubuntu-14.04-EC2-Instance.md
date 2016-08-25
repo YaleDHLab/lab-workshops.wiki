@@ -16,18 +16,21 @@ wget https://raw.githubusercontent.com/YaleDHLab/lab-workshops/ubuntu-bookworm/b
 sudo bash prepare_ubuntu_bookworm.sh
 
 # you can use the following responses to the prompt questions
+New password for the MySQL "root" user -> {{ passwordA }}
+Repeat password for the MySQL "root" user -> {{ passwordA }}
+Enter current password for root (enter for none) -> {{ passwordA }}
 Change the root password? -> n
 Remove anonymous users? -> y
 Disallow root login remotely? -> y
 Remove test database and access to it? -> y
 Reload privilege tables now? -> y
 Type a name for a MySQL User with all writing priveleges -> dbadmin
-Type a password for [dbadmin], then hit [Enter] -> {{ passwordA }}
-Retype the password for [dbadmin], then hit [Enter] -> {{ passwordA }}
+Type a password for [dbadmin], then hit [Enter] -> {{ passwordB }}
+Retype the password for [dbadmin], then hit [Enter] -> {{ passwordB }}
 Type a name for a MySQL User with read only priveleges, then hit [Enter] -> dbuser
-Type a password for [dbuser], then hit [Enter] -> {{ passwordB }}
-Retype the password for [dbuser] then hit [Enter] -> {{ passwordB }}
-Log into MySQL with your origin root password -> {{ your root password }}
+Type a password for [dbuser], then hit [Enter] -> {{ passwordC }}
+Retype the password for [dbuser] then hit [Enter] -> {{ passwordC }}
+Log into MySQL with your origin root password -> {{ passwordA }}
 
 # obtain bookworm source code
 git clone https://github.com/Bookworm-project/BookwormDB
