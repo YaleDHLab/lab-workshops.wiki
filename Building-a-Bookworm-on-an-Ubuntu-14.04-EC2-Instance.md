@@ -93,5 +93,16 @@ GRANT SELECT ON *.* TO '{{ the user that needs access }}'@'localhost';
 FLUSH PRIVILEGES;
 quit;
 ```
+You can then try restarting apache2 (`sudo service apache2 restart`) and reloading the page.
 
-You can then try restarting apache2 (`sudo service apache2 restart`) and reloading the page. If troubles persist, please feel free to [open an issue](https://github.com/YaleDHLab/lab-workshops/issues)!
+If your bookworm doesn't load and you see an error that says `_mysql_exceptions.OperationalError: (1114, "The table 'tmp' is full")` as discussed (here)[https://github.com/Bookworm-project/BookwormDB/issues/83#issuecomment-162938748], you might also try the following to update your mysql settings:
+
+```
+# run script to update mysql settings as discussed in the issue above
+cd ~
+wget https://raw.githubusercontent.com/YaleDHLab/lab-workshops/ubuntu-bookworm/bookworm/utils/update_mysql_settings.sh
+sudo bash update_mysql_settings.sh
+sudo /usr/sbin/mysqld restart
+```
+
+If these suggestions don't help or troubles persist, please feel free to [open an issue](https://github.com/YaleDHLab/lab-workshops/issues)!
