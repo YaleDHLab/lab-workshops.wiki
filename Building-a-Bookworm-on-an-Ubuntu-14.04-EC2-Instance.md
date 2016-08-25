@@ -12,7 +12,7 @@ ssh -i {{my-pem-file.pem}} ubuntu@{{my-public-dns}}
 screen
 
 # install dependencies
-wget https://raw.githubusercontent.com/YaleDHLab/lab-workshops/ubuntu-bookworm/bookworm/utils/prepare_ubuntu_bookworm.sh
+wget https://raw.githubusercontent.com/YaleDHLab/lab-workshops/master/bookworm/utils/prepare_ubuntu_bookworm.sh
 sudo bash prepare_ubuntu_bookworm.sh
 
 # you can use the following responses to the prompt questions
