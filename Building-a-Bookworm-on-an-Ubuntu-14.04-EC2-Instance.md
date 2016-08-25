@@ -34,9 +34,10 @@ Log into MySQL with your origin root password -> {{ passwordA }}
 
 # obtain bookworm source code
 git clone https://github.com/Bookworm-project/BookwormDB
+cd BookwormDB
+git reset --hard 50113e9afe49595cb9d99f406e2d31f98e310da0
 
 # install bookworm
-cd BookwormDB
 sudo python setup.py install
 
 # create a bookworm
@@ -151,8 +152,11 @@ Once you have your data in this format, you can install a custom Bookworm by run
 ```
 # update your MySQL settings
 cd ~
-wget wget https://raw.githubusercontent.com/YaleDHLab/lab-workshops/ubuntu-bookworm/bookworm/utils/update_mysql_settings.sh
+wget https://raw.githubusercontent.com/YaleDHLab/lab-workshops/ubuntu-bookworm/bookworm/utils/update_mysql_settings.sh
 sudo bash update_mysql_settings.sh
+sudo /usr/sbin/mysqld restart
+sudo service mysql restart
+sudo service apache2 restart
 
 # install the custom Bookworm
 cd custom_bookworm
@@ -161,14 +165,16 @@ bookworm build all
 bookworm build linechartGUI
 
 # relocate the app to the appropriate location
-sudo mv /var/www/custom_bookworm /var/www/html/custom_location
+sudo mv /var/www/custom_bookworm /var/www/html/custom_bookworm
 
 # identify your instance's public ip address
 wget http://ipinfo.io/ip -qO -
 
 # navigate to {{ your instance's public ip address/federalist }}
-# e.g. http://52.43.181.52/federalist/
+# e.g. http://52.43.181.52/custom_bookworm/
 ```
+
+You should now see your custom data visualized!
 
 # Troubleshooting
 
