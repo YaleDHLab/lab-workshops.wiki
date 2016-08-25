@@ -77,7 +77,7 @@ Once you have your data in this format, you can install a custom Bookworm by run
 ```
 # update your MySQL settings
 cd ~
-wget https://raw.githubusercontent.com/YaleDHLab/lab-workshops/ubuntu-bookworm/bookworm/utils/update_mysql_settings.sh
+wget https://raw.githubusercontent.com/YaleDHLab/lab-workshops/master/bookworm/utils/update_mysql_settings.sh
 sudo bash update_mysql_settings.sh
 sudo /usr/sbin/mysqld restart
 sudo service mysql restart
