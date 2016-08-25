@@ -74,6 +74,8 @@ first time.
 
 ## Troubleshooting
 
+#### Visualization doesn't load
+
 If the visualization doesn't load, you might try:
 Open devtools in Chrome with COMMAND+OPTION+i, then refresh the page. 
 Navigate to the Network tab of the dev tools, and check the requests that 
@@ -94,6 +96,8 @@ FLUSH PRIVILEGES;
 quit;
 ```
 You can then try restarting apache2 (`sudo service apache2 restart`) and reloading the page.
+
+#### Table 'tmp' is full
 
 If your bookworm doesn't load and you see an error that says `_mysql_exceptions.OperationalError: (1114, "The table 'tmp' is full")` as discussed (here)[https://github.com/Bookworm-project/BookwormDB/issues/83#issuecomment-162938748], you might also try the following to update your mysql settings:
 
