@@ -99,7 +99,7 @@ You can then try restarting apache2 (`sudo service apache2 restart`) and reloadi
 
 #### Table 'tmp' is full
 
-If your bookworm doesn't compile and you see an error that says `_mysql_exceptions.OperationalError: (1114, "The table 'tmp' is full")` as discussed [here](https://github.com/Bookworm-project/BookwormDB/issues/83#issuecomment-162938748), you might also try the following to update your mysql settings:
+If your bookworm doesn't compile and you see an error that says `_mysql_exceptions.OperationalError: (1114, "The table 'tmp' is full")` as discussed [here](https://github.com/Bookworm-project/BookwormDB/issues/83), you might also try the following to update your mysql settings:
 
 ```
 # run script to update mysql settings as discussed in the issue above
