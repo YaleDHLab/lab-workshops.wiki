@@ -23,7 +23,7 @@ To set the stage for some web programming work, let's create three files on our 
 
 `index.html` is a special HTML file--it's the file that is served by default when a webserver requests the content from a directory. Let's create a file named `index.html` with the following content:
 
-```
+```html
 <!DOCTYPE html>
 <html>
   <head>
@@ -43,7 +43,7 @@ To set the stage for some web programming work, let's create three files on our 
 
 Let's also create a file named `style.css` in which we can type some CSS to style our page. Add the following content to your `style.css` file:
 
-```
+```css
 * {
   margin: 0;
   padding: 0;
@@ -58,7 +58,7 @@ html {
 
 Finally, let's make a simple JavaScript file named `script.js` with the following content:
 
-```
+```javascript
 console.log('hello from script.js!');
 ```
 
