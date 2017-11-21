@@ -7,7 +7,21 @@ To get started, you'll need to install the following dependencies on your develo
 * [Sublime Text](https://www.sublimetext.com/) on your development machine.
 * [Python](https://www.python.org/)
 
-Once those are installed, you'll want to create a simple html page into which you can write some web content. To do so, create a file named `index.html` on your desktop and copy the following into that file:
+## Building Web Pages
+
+Web pages are made of elements from three different programming languages:
+
+**HTML** creates the structure of web pages.  
+**CSS** makes web pages look nice.  
+**JavaScript** makes web pages interactive.  
+
+If you are interested in learning more about one or more of these languages, you can take some [crash courses in HTML, CSS, and JavaScript at Codecademy](https://www.codecademy.com/) to learn more!
+
+## Boilerplate Files
+
+To set the stage for some web programming work, let's create three files on our desktop: `index.html`, `style.css`, and `script.js`. These files will be HTML, CSS, and JavaScript (respectively), the three programming languages from which web pages are built.
+
+`index.html` is a special HTML file--it's the file that is served by default when a webserver requests the content from a directory. Let's create a file named `index.html` with the following content:
 
 ```
 <!DOCTYPE html>
@@ -15,22 +29,42 @@ Once those are installed, you'll want to create a simple html page into which yo
   <head>
     <meta charset='UTF-8'>
     <title>Hello There!</title>
+    <link href='style.css' rel='stylsheet'>
   </head>
   <body>
     <div class='content'>
       <h1>Hello!</h1>
     </div>
 
-    <script></script>
+    <script src='script.js'></script>
   </body>
 </html>
 ```
 
-This file above is an example of an HTML document. HTML is the language in which web pages are written. The `<script>` tags in HTML documents are used to include JavaScript on a page.
+Let's also create a file named `style.css` in which we can type some CSS to style our page. Add the following content to your `style.css` file:
+
+```
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body,
+html {
+  width: 100%;
+  height: 100%;
+}
+```
+
+Finally, let's make a simple JavaScript file named `script.js` with the following content:
+
+```
+console.log('hello from script.js!');
+```
 
 ## Starting a web server
 
-Once you've saved your index.html file, we'll want to start a web server on your desktop. To do so, you'll need to open a terminal:
+Once you've saved your HTML, CSS, and JavaScript files, we'll want to start a web server on your desktop. To do so, you'll need to open a terminal:
 
 | Operating System | Command |
 |---|---|
