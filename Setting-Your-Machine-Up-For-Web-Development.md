@@ -7,14 +7,14 @@ To get started, you'll need to install the following dependencies on your develo
 * [Sublime Text](https://www.sublimetext.com/) on your development machine.
 * [Python](https://www.python.org/)
 
-Once those are installed, you'll want to create a simple html page into which you can write your JavaScript. To do so, create a file named `index.html` on your desktop and copy the following into that file:
+Once those are installed, you'll want to create a simple html page into which you can write some web content. To do so, create a file named `index.html` on your desktop and copy the following into that file:
 
 ```
 <!DOCTYPE html>
 <html>
   <head>
     <meta charset='UTF-8'>
-    <title>Hello JavaScript!</title>
+    <title>Hello There!</title>
   </head>
   <body>
     <div class='content'>
@@ -26,7 +26,7 @@ Once those are installed, you'll want to create a simple html page into which yo
 </html>
 ```
 
-This file above is an example of an HTML document. HTML is the language in which web pages are written. The `<script>` tags in HTML documents are used to include JavaScript on a page. In what follows below, we'll type all of our JavaScript between the opening `<script>` tag and the closing `</script>` tag.
+This file above is an example of an HTML document. HTML is the language in which web pages are written. The `<script>` tags in HTML documents are used to include JavaScript on a page.
 
 ## Starting a web server
 
@@ -65,4 +65,4 @@ Once the developer tools are open, click the three dots at the top of the develo
 
 ![Chrome dev tools](./images/chrome-dev-tools.png)
 
-We'll discuss the different aspects of the dev tools during the session. For now, let's leave the dev tools open so we can investigate different aspects of the webpage in which we'll type our JavaScript.
+For now, let's leave the dev tools open so we can investigate different aspects of the webpage we're working on.
